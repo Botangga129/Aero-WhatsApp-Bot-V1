@@ -25,7 +25,7 @@ export default {
 
   // Atribut "Fake Channel" untuk semua balasan bot
   channel: {
-    link: 'https://whatsapp.com/channel/0029VbE3MRY1HspuRdaT3v3b',
+    link: 'https://whatsapp.com/channel/0029VbDNZQf1SWt2mcuUAM1y',
     code: '0029VbE3MRY1HspuRdaT3v3b',
     // Kosongkan: JID & nama channel diambil otomatis dari invite code saat bot terhubung.
     // Isi manual (contoh '120363xxxxxxxxxx@newsletter') jika ingin melewati lookup.
